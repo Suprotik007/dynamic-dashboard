@@ -1,5 +1,6 @@
-import HomeLayout from "../../../Pages/PageLayout";
+import PageLayout from "../../../Pages/PageLayout";
+
 
 export default function layout() {
-    return <HomeLayout></HomeLayout>
+    return <PageLayout></PageLayout>
 }

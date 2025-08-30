@@ -12,7 +12,7 @@ const Sidebar = () => {
          
 
           <div className="flex-1">
-            <ul className="pt-2 pb-4 space-y-2 text-sm">
+            <ul className="pt-2 pb-4 space-y-4 text-sm">
               {/* Overview */}
               <li className="bg-orange-300 rounded-md">
                 <a href="#" className="flex items-center p-2 space-x-3">
